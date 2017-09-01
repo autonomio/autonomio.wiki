@@ -1,1 +1,2 @@
-Welcome to the core-module wiki!
+## Version 0.4.0 
+#### Date 1st September, 2017
