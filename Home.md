@@ -4,7 +4,8 @@
 ### Features
 
 - added LearningRateScheduler callback
-- Hyperscan now shows the day and the month of the estimated finish
+- added an option to save the best model among the all epochs
+- hyperscan now shows the day and the month of the estimated finish
 
 ## Version 0.5.0(dev) 
 #### Date 25th September, 2017
